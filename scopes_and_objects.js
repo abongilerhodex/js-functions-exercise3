@@ -32,7 +32,7 @@ const studentProfile = {
   studentNumber: 21341243,
   userName: 'Abongile_mb',
   campus: 'Redhill',
-  email: 'abongilerhodex@gamil.com',
+  email: 'abongilerhodex@gmail.com',
   modules:{ 
     Engineering: 'Thermodynamics I',
     Math: 'Numerical Methods & Computing',
